@@ -1,0 +1,8 @@
+# 컴파일 결과
+bin/
+out/
+*.class
+
+# 맥, 에디터
+.DS_Store
+.vscode/
